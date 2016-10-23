@@ -1,1 +1,1 @@
-Welcome to the splendider-stage wiki!
+go back to the splendider-stage wiki!
